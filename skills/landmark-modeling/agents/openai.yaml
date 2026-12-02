@@ -1,0 +1,4 @@
+interface:
+  display_name: "Landmark Modeling"
+  short_description: "Offline Blender modeling for real-world buildings and civic structures with clearance checks, shared facade grids, clean glass cavities, and Nanite-ready FBX export."
+  default_prompt: "Use $landmark-modeling to build a clearance-checked, zero-Z-fighting structural shell and reproducible FBX export ready for street-level-lookdev."

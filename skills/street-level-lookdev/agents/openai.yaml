@@ -1,0 +1,4 @@
+interface:
+  display_name: "Street-Level LookDev"
+  short_description: "Fresh-context UE 5.9 material and day/night lighting pass (Lumen HWRT, Substrate, Nanite, MegaLights) with paired multi-weather viewport verification."
+  default_prompt: "Use $street-level-lookdev on a verified landmark FBX to build an idempotent UE 5.9 material and lighting script, enforce the night luminance budget, and verify with paired day/night contact sheets."
